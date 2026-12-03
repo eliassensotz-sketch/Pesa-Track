@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10231d">
+  <meta name="description" content="PesaTrack helps you stay in control of your money, wherever life takes you.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg">
+  <title>PesaTrack — Your money, in focus</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="lockScreen" class="lock-screen hidden"><div class="lock-card"><div class="brand-mark">P</div><span class="eyebrow">WELCOME BACK</span><h1>Unlock PesaTrack</h1><p>Your finances are private on this device.</p><form id="unlockForm"><input id="unlockPin" inputmode="numeric" maxlength="8" type="password" placeholder="Enter your PIN" aria-label="PIN" required><button class="button primary">Unlock</button></form><button id="resetPin" class="text-button">Forgot PIN? Reset this device</button><div id="lockError" class="error"></div></div></div>
+  <div class="app-shell">
+    <aside class="sidebar"><a class="brand" href="#dashboard"><span class="brand-mark">P</span><span>Pesa<span class="brand-light">Track</span><small>PERSONAL FINANCE</small></span></a><div class="profile"><div class="avatar">J</div><div><strong>Juma's wallet</strong><span>Personal space</span></div><button id="profileMenu" class="icon-button" aria-label="Profile menu">•••</button></div><nav class="main-nav" id="navigation"><span class="nav-label">OVERVIEW</span><button data-page="dashboard" class="nav-item active"><i>▦</i>Dashboard</button><button data-page="transactions" class="nav-item"><i>↕</i>Transactions</button><button data-page="accounts" class="nav-item"><i>▤</i>Accounts</button><span class="nav-label">PLAN & GROW</span><button data-page="budgets" class="nav-item"><i>◷</i>Budgets</button><button data-page="bills" class="nav-item"><i>▣</i>Bills & calendar</button><button data-page="goals" class="nav-item"><i>◎</i>Savings goals</button><button data-page="debts" class="nav-item"><i>⇄</i>Debts</button><span class="nav-label">YOUR MONEY</span><button data-page="insights" class="nav-item"><i>⌁</i>Insights & reports</button><button data-page="settings" class="nav-item"><i>⚙</i>Settings</button></nav><div class="sidebar-bottom"><div class="sync-card"><div class="sync-icon">↻</div><div><strong id="syncLabel">Saved on this device</strong><span id="syncDetail">Offline ready</span></div><span class="online-dot"></span></div><div class="sidebar-footer">Made for your money <span>🇹🇿</span></div></div></aside>
+    <main class="main-content"><header class="topbar"><button id="menuToggle" class="icon-button mobile-menu" aria-label="Open menu">☰</button><div class="breadcrumbs"><span>My finances</span><b>/</b><strong id="pageCrumb">Dashboard</strong></div><div class="top-actions"><div class="today-label" id="todayLabel"></div><button id="notifyBtn" class="icon-button notification" title="Notifications">♧<span></span></button><button id="quickAdd" class="button primary add-button"><b>＋</b> Add transaction</button></div></header>
+      <section id="pageContent" class="page-content"></section>
+    </main>
+  </div>
+  <div id="modalRoot"></div><div id="toast" class="toast"></div>
+  <style>@media print{body{background:#fff}.sidebar,.topbar,.heading-actions,.icon-button,.button,.text-link,.filters{display:none!important}.main-content{margin:0}.page-content{max-width:none;padding:0}.card{box-shadow:none;break-inside:avoid;border-color:#ddd}.data-table th,.data-table td{color:#111}.page-heading h1,.card-title{color:#111}}</style>
+  <script src="app.js"></script>
+</body></html>
